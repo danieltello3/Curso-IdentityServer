@@ -423,3 +423,6 @@ appsettings*.json
 # Build output
 bin/
 obj/
+
+# Mac files
+*.DS_Store

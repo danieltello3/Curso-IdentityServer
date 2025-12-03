@@ -8,9 +8,9 @@ services:
           POSTGRES_PASSWORD: postgres123
           POSTGRES_DB: identitydb
         ports:
-          - "5432:5432"
+          - "1602:5432"
         volumes:
-          - C:\postgresql_identity:/var/lib/postgresql/data
+          - /Users/daniel/Documents/Work/Maquisistema/Curso_NET/Proyecto2/Volumenes/identity_db_data:/var/lib/postgresql/data
         networks:
             - galaxy_security
 
